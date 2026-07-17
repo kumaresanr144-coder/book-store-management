@@ -4,7 +4,6 @@ import StatCard from '../../components/admin/StatCard';
 import DataTable from '../../components/admin/DataTable';
 import { formatCurrency } from '../../utils/helpers';
 import Spinner from '../../components/common/Spinner';
-import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from 'recharts';
 
 export default function AdminDashboard() {
   const { data, isLoading } = useQuery({

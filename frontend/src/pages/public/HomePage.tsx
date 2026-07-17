@@ -5,7 +5,6 @@ import SearchBar from '../../components/books/SearchBar';
 import BookGrid from '../../components/books/BookGrid';
 import { useCallback } from 'react';
 import { useNavigate } from 'react-router-dom';
-import type { BookFilters } from '../../types';
 
 const CATEGORIES = ['Fiction', 'Non-Fiction', 'Science', 'Technology', 'History', 'Philosophy', 'Art', 'Biography', 'Fantasy', 'Mystery'];
 

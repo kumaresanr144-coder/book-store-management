@@ -53,7 +53,7 @@ export default function AdminBookFormPage() {
   });
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
-    const { name, value, type } = e.target;
+    const { name, value } = e.target;
     const numericTypes = ['price', 'stock_quantity', 'page_count'];
     setForm((prev) => ({ ...prev, [name]: numericTypes.includes(name) ? Number(value) : value }));
   };
